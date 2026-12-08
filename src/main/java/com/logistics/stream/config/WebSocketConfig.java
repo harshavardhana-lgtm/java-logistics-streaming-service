@@ -13,7 +13,7 @@ public class WebSocketConfig implements WebSocketConfigurer {
     private final ShipmentStreamHandler handler;
 
     public WebSocketConfig(ShipmentStreamHandler handler) {
-        this.handler = handler;
+        this.handler = handler;// this header
     }
 
     @Override
